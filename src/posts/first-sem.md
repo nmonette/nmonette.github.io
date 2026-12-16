@@ -14,7 +14,7 @@ I will clarify this by stating that my mental state is not generally *bad*. When
 
 I generated this plot as a way to say that in my current circumstances, I do think I am struggling **more** than I should be in the research process. I largely attribute this to life instabilities external to research: I just moved to a new city (and back to my home country), I am re-establishing myself socially, etc. One might say that in an ideal world my research life is completely independent from my extracurricular life, but this simply is not the case. Alas, the additional instabilities of life transitions also make the research process more debilitating. To be a little more positive, I am very lucky to have a lovely and supportive lab and advisor, and they are helping me feel like there is a way up from here.
 
-> **Reflection 1**: it is important to accept that research may provide some amount of emotional instability, and therefore it may be important to minimize other sources of life instability where reasonable.
+> **Reflection 1**: It is important to accept that research may provide some amount of emotional instability, and therefore it may be important to minimize other sources of life instability where reasonable.
 
 ### Struggles of a Changing Field
 Fortunately or unfortunately, the LLM era is upon us. At least in the echo chamber I live in, LLM agents are everywhere, and I don't exactly expect their utilization to decrease in the near future. On the robotics side, there is a near-infinite amount of discourse about whether or not advancements in "agentic robotics" are going to remove the need for robotics research in general. I don't feel the need to throw my hat in the ring for that discussion, but it definitely gives a sense that things are rapidly changing in our field. 
@@ -26,7 +26,9 @@ I remain optimistic that things will largely even out as a research field, and t
 > **Reflection 2**: Robotics, reinforcement learning, and even machine learning are all rapidly changing fields. I sometimes consider trading off short-term reactivity with long-term planning if we feel too uncertain about where the field is heading, but I don't know if this is the right way to go about research.
 
 ### Struggles of Ideation
-In my opinion, the ideation process of research is the "good" type of struggle. I would identify this as the sort of "things aren't working and I'm frustrated/stuck" place that I sometimes have gone to, although I do feel that with good supervision and collaborators, this friction can be reduced to add minimal stress onto someone's actual mental wellbeing. I personally value brainstorming and talking through ideas, and I think that when things aren't working this is how we learn the most about both how to do research broadly and also how to attack our specific problem that we are working on.
+In my opinion, the ideation process of research is the "good" type of struggle. I would identify this as the sort of "things aren't working and I'm frustrated/stuck" place that I sometimes have gone to, although I do feel that with good supervision and collaborators, this friction can be reduced to add minimal stress onto someone's actual mental wellbeing. I personally value brainstorming and talking through ideas, and I think that when things aren't working this is how we learn the most about both how to do research broadly and also how to attack our specific problem that we are working on. 
+
+While trying to *unstick* onself on-the-spot may present a significant challenge, I remain hopeful that with the right collaboration and mentorship, this can become one of the joys of science as opposed to a subject of worry.
 
 > **Reflection 3**: I would like to get more comfortable with sitting in the ideation phase, and working through "stuckness" in a way that minimizes its impact on my mental state.
 

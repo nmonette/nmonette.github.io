@@ -9,7 +9,7 @@ const keywords = {
   'on-unsupervised-environment-design': [
     'open-endedness', 'reinforcement learning', 'min-max optimization',
   ],
-  'first-sem': ['PhD Life', 'Introspection']
+  'first-sem': ['PhD life', 'introspection']
 }
 
 // Optional index thumbnails, keyed by the Markdown filename without .md.
