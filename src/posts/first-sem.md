@@ -25,6 +25,11 @@ I remain optimistic that things will largely even out as a research field, and t
 
 > **Reflection 2**: Robotics, reinforcement learning, and even machine learning are all rapidly changing fields. I sometimes consider trading off short-term reactivity with long-term planning if we feel too uncertain about where the field is heading, but I don't know if this is the right way to go about research.
 
+### Struggles of Ideation
+In my opinion, the ideation process of research is the "good" type of struggle. I would identify this as the sort of "things aren't working and I'm frustrated/stuck" place that I sometimes have gone to, although I do feel that with good supervision and collaborators, this friction can be reduced to add minimal stress onto someone's actual mental wellbeing. I personally value brainstorming and talking through ideas, and I think that when things aren't working this is how we learn the most about both how to do research broadly and also how to attack our specific problem that we are working on.
+
+> **Reflection 3**: I would like to get more comfortable with sitting in the ideation phase, and working through "stuckness" in a way that minimizes its impact on my mental state.
+
 ### Concluding Statements
 A small disclaimer: I don't feel any pressure from e.g. labmates, mentors, or my advisor that is causing any strain on my mental health. On the "micro" level this is happening as a result of my own internal pressure, and on a "macro" level, I feel this is a systemic issue. I would also like to clarify that nothing in this is advice and I am only mirroring my own feelings on my experiences, which may be **VERY** different from yours! Please do not read this as prescriptive.
 
