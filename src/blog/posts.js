@@ -7,13 +7,18 @@ const files = import.meta.glob('../posts/*.md', {
 const keywords = {
   lam: ['robotics', 'latent actions', 'pretraining'],
   'on-unsupervised-environment-design': [
-    'reinforcement learning', 'min-max optimization',
+    'open-endedness', 'reinforcement learning', 'min-max optimization',
   ],
+  'first-sem': ['PhD Life', 'Introspection']
 }
 
 // Optional index thumbnails, keyed by the Markdown filename without .md.
 // Paths start at public/; posts without an override use their first image.
 const thumbnails = {
+  'first-sem': {
+    src: '/mental_health.png',
+    alt: 'Plot describing my mental state'
+  },
   lam: {
     src: '/lam_openx_discrete_sup.png',
     alt: 'Skill comparison',
